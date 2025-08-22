@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build Gamer Premium</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.container {
+    max-width: 900px;
+    background-color: rgba(0,0,0,0.85);
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 0 35px rgba(0,0,0,0.8);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffcc00;
+    text-shadow: 3px 3px 8px #000;
+}
+
+.component {
+    background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(0,0,0,0.2));
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    transition: transform 0.5s, box-shadow 0.5s, background 0.4s;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+}
+
+.component:nth-child(1){animation-delay:0.1s;}
+.component:nth-child(2){animation-delay:0.2s;}
+.component:nth-child(3){animation-delay:0.3s;}
+.component:nth-child(4){animation-delay:0.4s;}
+.component:nth-child(5){animation-delay:0.5s;}
+.component:nth-child(6){animation-delay:0.6s;}
+.component:nth-child(7){animation-delay:0.7s;}
+.component:nth-child(8){animation-delay:0.8s;}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.component:hover {
+    transform: translateY(-15px) rotateX(1deg);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.9);
+    background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(0,0,0,0.25));
+}
+
+.component h2 {
+    color: #ffdd57;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+    transition: color 0.3s;
+}
+
+.component h2:hover {
+    color: #00ffff;
+}
+
+.component p {
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.component-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.component-icon {
+    font-size: 2.5rem;
+    color: #00ffff;
+    margin-bottom: 10px;
+}
+
+.buy-button {
+    background: linear-gradient(to right, #00ffff, #00b3b3);
+    color: #000;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.4s, color 0.4s, transform 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    align-self: stretch; /* botão ocupa toda largura do card */
+    text-align: center;
+    margin-top: 12px;
+}
+
+.buy-button:hover {
+    background: linear-gradient(to right, #00b3b3, #008080);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+}
+
+.summary {
+    margin-top: 40px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(0,0,0,0.3));
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.7);
+    animation: fadeInUp 1s forwards;
+}
+
+.summary h2 {
+    color: #ffcc00;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    text-shadow: 2px 2px 6px #000;
+}
+
+.component div {
+    display: flex;
+    flex-direction: column;
+}
+
+@media(max-width: 600px){
+    .component {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Build Gamer Premium</h1>
+
+    <div class="component processor">
+        <i class="fa-solid fa-microchip component-icon"></i>
+        <div class="component-info">
+            <h2>Processador</h2>
+            <p>AMD Ryzen 7 5700X (8c/16t, 3.4–4.6 GHz)</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.amazon.com.br/PROCESSADOR-AMD-5700X-100-100000926WOF-Cerâmica/dp/B09VCHQHZ6" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="component motherboard">
+        <i class="fa-solid fa-circuit-board component-icon"></i>
+        <div class="component-info">
+            <h2>Placa-mãe</h2>
+            <p>Gigabyte B550M Aorus Elite (mATX, AM4)</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.amazon.com.br/PLACA-GIGABYTE-B550M-AORUS-ELITE/dp/B08BN8VD23" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="component ram">
+        <i class="fa-solid fa-memory component-icon"></i>
+        <div class="component-info">
+            <h2>Memória RAM</h2>
+            <p>Kingston Fury Beast 16 GB (2×8 GB) DDR4-3200</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.terabyteshop.com.br/produto/21175/memoria-kingston-fury-beast-16gb-3200mhz-ddr4-preto-kf432c16bb16" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="component gpu">
+        <i class="fa-solid fa-video component-icon"></i>
+        <div class="component-info">
+            <h2>Placa de Vídeo</h2>
+            <p>Gigabyte Radeon RX 7600 Gaming OC 8 GB</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.pichau.com.br/placa-de-video-gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-128-bit-gv-r76gaming-oc-8gd" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="component ssd">
+        <i class="fa-solid fa-hdd component-icon"></i>
+        <div class="component-info">
+            <h2>SSD</h2>
+            <p>Kingston NV2 1 TB NVMe PCIe 3.0</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.amazon.com.br/Kingston-Leitura-3500MB-Gravação-2100MB/dp/B0BBWH1R8H" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="component psu">
+        <i class="fa-solid fa-bolt component-icon"></i>
+        <div class="component-info">
+            <h2>Fonte</h2>
+            <p>Pichau Nidus 650 W 80+ Bronze</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.pichau.com.br/fonte-pichau-nidus-650l-650w-80-plus-bronze-preto-pg-ndl650-01br" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="component cooler">
+        <i class="fa-solid fa-water-ladder component-icon"></i>
+        <div class="component-info">
+            <h2>Watercooler</h2>
+            <p>PCYES Sangue Frio 3 ARGB 360 mm</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.amazon.com.br/WATER-COOLER-SANGUE-BLACK-VULCAN/dp/B0CZS5SSTQ" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="component case">
+        <i class="fa-solid fa-box-open component-icon"></i>
+        <div class="component-info">
+            <h2>Gabinete</h2>
+            <p>Aigo Darkflash Arc1 (Mid-Tower, vidro, Preto)</p>
+            <p>💲 R$ ???</p>
+            <a href="https://www.pichau.com.br/gabinete-gamer-aigo-darkflash-arc1-mid-tower-lateral-de-vidro-preto-arc1-bk" class="buy-button" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <div class="summary">
+        <h2>Resumo da Build</h2>
+        <p>Total: R$ ???</p>
+        <p>Ideal para jogos 1080p/1440p, streaming e multitarefa intensa.</p>
+        <p>Placa-mãe premium Aorus Elite, watercooler 3 fans ARGB, gabinete estilo aquário preto.</p>
+    </div>
+
+</div>
+</body>
+</html>
